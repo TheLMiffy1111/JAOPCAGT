@@ -39,6 +39,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -144,7 +145,8 @@ dependencies {
 	modImplementation "curse.maven:configuration-444699:5030099"
 	implementation "io.github.llamalad7:mixinextras-forge:0.5.0"
 	modImplementation("com.gregtechceu.gtceu:gtceu-1.19.2:1.2.3.a:slim") {transitive = false}
-	modImplementation("mezz.jei:jei-1.19.2-forge:11.8.1.1034") {transitive = false}
+	modImplementation("net.mezzdev.config:mezz_config-1.19.2-forge:0.7.1") {transitive = false}
+	modImplementation("mezz.jei:jei-1.19.2-forge:11.81.0.1103") {transitive = false}
 
 	// Testing
 	modImplementation "software.bernie.geckolib:geckolib-forge-1.19:3.1.40"
