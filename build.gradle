@@ -39,6 +39,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -154,7 +155,7 @@ dependencies {
 		officialMojangMappings()
 		parchment "org.parchmentmc.data:parchment-1.21.1:2024.11.17@zip"
 	}
-	neoForge "net.neoforged:neoforge:21.1.249"
+	neoForge "net.neoforged:neoforge:21.1.268"
 
 	// Dependencies
 	implementation "thelm.jaopca:JAOPCA-1.21.1:5.0.13.22"
